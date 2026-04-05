@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1,
+    "name": "Story Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sports Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "sports",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Comedy Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 20,
+    "category": "paid",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Horror Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "horror",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 5,
+    "name": "English Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 10,
+    "category": "paid",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Second Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Adventure Book",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 15,
+    "category": "paid",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Story Book 2",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "story",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Story Book 3",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "story",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Comedy Book 2",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Comedy Book 3",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Comedy Book 4",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Comedy Book 5",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Comedy Book 6",
+    "title": "Lorem ipsum dolor sit amet",
+    "price": 0,
+    "category": "free",
+    "image": "/Books.jpg"
+  }
+]

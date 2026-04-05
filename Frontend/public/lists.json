@@ -1,0 +1,115 @@
+[
+    {
+        "id": 1,
+        "name": "stroy Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        
+        "id": 2,
+        "name": "Sports Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "sports",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Comedy Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 20,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Horor Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "horor",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 5,
+        "name": "english Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "english",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 6,
+        "name": "second Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "second",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 7,
+        "name": "stroy Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 8,
+        "name": "stroy Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "story",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 9,
+        "name": "stroy Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "story",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 10,
+        "name": "comedys Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 10,
+        "name": "comedys Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 10,
+        "name": "comedys Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 10,
+        "name": "comedys Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    },
+    {
+        "id": 10,
+        "name": "comedys Book",
+        "title": "lorem, ipsum dolor sit amet",
+        "price": 0,
+        "category": "free",
+        "image": "http://localhost:5173/public/Books.jpg"
+    }
+]
